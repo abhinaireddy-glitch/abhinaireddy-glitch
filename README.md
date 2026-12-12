@@ -79,7 +79,29 @@ An AI-powered application designed to provide food information, personalized rec
 - 🎯 Personalized food recommendations.
 
 **Technologies:** Python · React · FastAPI · SQLite · Docker · LLM Integration
+### 🛡️ CipherNest
 
+**Multi-Agent AI Cybersecurity Defense System**
+
+An AI-powered cybersecurity project developed and implemented during a hackathon. CipherNest uses a multi-agent architecture to coordinate security analysis and assist in identifying potential cybersecurity threats.
+
+**Key Features**
+- 🧩 Multi-agent coordination.
+- 🔍 Security event and threat analysis.
+- 🤖 AI-assisted cybersecurity operations.
+- 📊 Modular architecture for extensibility.
+
+**Technologies:** Python · AI Agents · Multi-Agent Architecture · Cybersecurity
+
+<div align="center">
+
+<a href="https://github.com/abhinaireddy/ciphernest">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
 <div align="center">
 
 <a href="https://github.com/abhinaireddy-glitch/foodinsightai">
