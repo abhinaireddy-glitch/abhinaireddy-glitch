@@ -326,3 +326,8 @@ A coordinated system of autonomous AI agents designed to detect, analyze, and re
 <div align="center">
   <sub>⭐ If you like my work, consider starring my repositories!</sub>
 </div>
+## LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/ABHINAIREDDY)
+
+![LeetCode Heatmap](https://leetcard.jacoblin.cool/ABHINAIREDDY?ext=heatmap)
